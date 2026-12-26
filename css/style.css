@@ -396,7 +396,7 @@ body[data-tone="light"] .tilt img, body[data-tone="light"] .tilt video { box-sha
   .intro { display: grid; grid-template-columns: min(41vw, 620px) minmax(0, 1fr); column-gap: 3rem; align-items: center; }
   .intro > * { grid-column: 2; }
   .intro > .hero { grid-column: 1; grid-row: 1 / span 6; order: 0; align-self: end; height: min(88vh, 800px); margin: 0 0 -3rem; justify-content: center; }
-  .intro .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; padding: 1.5rem 1.75rem; }
+  .intro .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; padding: 1.5rem 1.75rem; }
   .intro .stats strong { font-size: clamp(1.35rem, 1.95vw, 1.9rem); }
   .intro .stats span { max-width: none; }
   .intro__name { font-size: clamp(3rem, 6.4vw, 6rem); }
